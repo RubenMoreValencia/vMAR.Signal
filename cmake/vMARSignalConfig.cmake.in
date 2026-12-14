@@ -1,0 +1,5 @@
+@PACKAGE_INIT@
+include(CMakeFindDependencyMacro)
+find_dependency(vmar_numalg CONFIG REQUIRED)
+include("${CMAKE_CURRENT_LIST_DIR}/vMARSignalTargets.cmake")
+check_required_components(vMARSignal)

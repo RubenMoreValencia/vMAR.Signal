@@ -1,0 +1,13 @@
+# Signal-H01 dependency record. Candidate pin is explicit and not a release claim.
+provider=vMAR.NumAlg
+version_candidate=1.3.0
+commit=3f358526315363b17569ae3a00ba37a810f92695
+target=vmar::vmar_numalg
+required_symbols=vmar_na_dot
+signal_h01_pin_status=verified_local_checkout_and_installed_provider
+signal_h01_provider_operation=vmar_na_dot_used_in_macos_release_and_sanitizer_builds
+numalg_release_status=not_asserted_by_signal_acceptance
+replacement_policy=no_HEAD_substitution; no automatic update
+
+# No dependency on vMAR, EQUDIF, GeoAlgSpa, CinEstArt, DinDifMBody, Opt,
+# CtrlMov, Hybrid, EstObs, IdentSys, PlanTray, ML, or specialized engines in H01.

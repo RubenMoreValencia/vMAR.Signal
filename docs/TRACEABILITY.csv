@@ -1,0 +1,9 @@
+requirement,source,implementation,verification,status
+SIG-H01-01,DEH-vMAR-1.0 §2 H10 + Plan Maestro MP-F8,src/signal.c ring API,tests/test_signal.c::test_ring;macOS CTest 1/1,passed_local_macos_2026-12-14
+SIG-H01-02,Plan Maestro signal window recovery,src/signal.c ring_read_latest,tests/test_signal.c::test_ring;macOS CTest 1/1,passed_local_macos_2026-12-14
+SIG-H01-03,DEH-vMAR-1.0 §11 Signal convolution,src/signal.c vmar_signal_convolve,tests/test_signal.c::test_convolution_and_fir;R oracle PASS;macOS CTest 1/1,passed_local_macos_2026-12-14
+SIG-H01-04,DEH-vMAR-1.0 §11 Signal filters,src/signal.c vmar_signal_fir,tests/test_signal.c::test_convolution_and_fir;R oracle PASS;macOS CTest 1/1,passed_local_macos_2026-12-14
+SIG-H01-05,DEH-vMAR-1.0 §11 Signal FFT + Plan Maestro sinusoid/impulse/Parseval,src/signal.c vmar_signal_fft,tests/test_signal.c::test_fft_and_bins;Python direct DFT;R oracle PASS,passed_local_macos_2026-12-14
+SIG-H01-06,Plan Maestro MP-F8 spectral time semantics,src/signal.c vmar_signal_frequency_bin,tests/test_signal.c::test_fft_and_bins;R oracle PASS,passed_local_macos_2026-12-14
+SIG-H01-07,CT error/output integrity,src/signal.c all operations,tests/test_signal.c;Release and ASan/UBSan CTest 1/1 each,passed_local_macos_2026-12-14
+SIG-H01-08,CT deterministic caller workspace,include/vmar_signal/signal.h + src/signal.c,workspace size and alias tests;Release and ASan/UBSan CTest 1/1 each,passed_local_macos_2026-12-14

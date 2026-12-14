@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vmar-signal"
+version = "0.1.0"
+description = "Python consumer for the native vMAR.Signal C23 library"
+requires-python = ">=3.10"
+authors = [{name = "Rubén Alexander More Valencia"}]
+license = {text = "MIT"}
+dependencies = []
+
+[tool.setuptools]
+packages = ["vmar_signal"]

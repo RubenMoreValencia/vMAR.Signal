@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.21)
+project(vmar_signal_installed_consumer LANGUAGES C)
+find_package(vMARSignal 0.1.0 EXACT CONFIG REQUIRED)
+add_executable(signal_external_consumer main.c)
+target_link_libraries(signal_external_consumer PRIVATE vmar::signal)

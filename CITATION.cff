@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "vMAR.Signal"
+message: "Cite this software as a candidate implementation; replace version and DOI after release."
+authors:
+  - family-names: "More Valencia"
+    given-names: "Rubén Alexander"
+version: "0.1.0"
